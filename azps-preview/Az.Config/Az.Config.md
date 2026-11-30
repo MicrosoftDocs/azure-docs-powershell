@@ -2,7 +2,7 @@
 Module Name: Az.Config
 Module Guid: 5b70ac45-5011-483b-bf9b-e6584f1f8ef3
 Download Help Link: https://learn.microsoft.com/powershell/module/az.config
-Help Version: 0.1.6
+Help Version: 0.1.7
 Locale: en-US
 content_git_url: https://github.com/Azure/azclips/tree/main/src/PS/Config/help
 original_content_git_url: https://github.com/Azure/azclips/tree/main/src/PS/Config/help
@@ -14,13 +14,10 @@ Configuration management cmdlets for Azure PowerShell
 
 ## Az.Config Cmdlets
 ### [Get-AzConfig](Get-AzConfig.md)
-Retrieve a configuration value.
+Retrieve effective configuration values, including defaults.
 
 ### [Get-AzConfigInfo](Get-AzConfigInfo.md)
 Display information about valid configuration keys.
-
-### [Get-AzConfigList](Get-AzConfigList.md)
-List all configuration settings.
 
 ### [Remove-AzConfig](Remove-AzConfig.md)
 Delete a configuration value.
