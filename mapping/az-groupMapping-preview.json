@@ -15,7 +15,6 @@
 
   "Get-AzConfig": "Config",
   "Get-AzConfigInfo": "Config",
-  "Get-AzConfigList": "Config",
   "Remove-AzConfig": "Config",
   "Set-AzConfig": "Config",
 
