@@ -6,6 +6,7 @@ Help Version: 1.0.0.0
 Locale: en-US
 content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/DataLakeStore/DataLakeStore/help/Az.DataLakeStore.md
 original_content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/DataLakeStore/DataLakeStore/help/Az.DataLakeStore.md
+ms.date: 12/01/2026
 ---
 
 # Az.DataLakeStore Module
@@ -45,6 +46,9 @@ Gets the summary of total size, files and directories contained in the path spec
 
 ### [Get-AzDataLakeStoreDeletedItem](Get-AzDataLakeStoreDeletedItem.md)
 Searches for deleted entries in trash which match the filter.
+
+### [Get-AzDataLakeStoreDeletedItemsWithToken](Get-AzDataLakeStoreDeletedItemsWithToken.md)
+Searches for deleted entries in the Data Lake Store trash using pagination support.
 
 ### [Get-AzDataLakeStoreFirewallRule](Get-AzDataLakeStoreFirewallRule.md)
 Gets the specified firewall rules in the specified Data Lake Store. If no firewall rule is specified, then lists all firewall rules for the account.

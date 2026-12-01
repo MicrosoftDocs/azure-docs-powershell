@@ -6,6 +6,7 @@ Help Version: 0.1.0.0
 Locale: en-US
 content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/Search/Search/help/Az.Search.md
 original_content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/Search/Search/help/Az.Search.md
+ms.date: 12/01/2026
 ---
 
 # Az.Search Module
@@ -36,6 +37,9 @@ Gets shared private link resources(s) of the Azure AI Search service.
 
 ### [Invoke-AzSearchNetworkSecurityPerimeterConfigurationReconcile](Invoke-AzSearchNetworkSecurityPerimeterConfigurationReconcile.md)
 Reconciles the network security perimeter configuration for the Azure AI Search service.
+
+### [Invoke-AzSearchServiceUpgrade](Invoke-AzSearchServiceUpgrade.md)
+Upgrades the Azure AI Search service to the latest version available.
 
 ### [New-AzSearchAdminKey](New-AzSearchAdminKey.md)
 Regenerates an admin key of the Azure AI Search service.

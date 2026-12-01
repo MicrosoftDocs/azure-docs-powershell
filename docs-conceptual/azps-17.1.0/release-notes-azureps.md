@@ -4,6 +4,7 @@ ms.custom: devx-track-azurepowershell
 ms.devlang: powershell
 ms.service: azure-powershell
 title: Azure PowerShell release notes
+ms.date: 12/01/2026
 ---
 
 # Azure PowerShell release notes
@@ -143,7 +144,7 @@ title: Azure PowerShell release notes
 #### Az.StorageSync 2.7.2
 * Updated the 'Set-AzStorageSyncServer' help description to explain that the cmdlet patches a server's managed identity and re-establishes the trust relationship between the server and its storage sync service, and updated the example to use a placeholder for 'ServerId'
 
-## Upcoming Release
+## Upcoming release: Az.NetAppFiles
 #### Az.NetAppFiles
 * Removed deprecated subvolume cmdlets and aliases, the `EnableSubvolume` volume parameter, and `EnableSubvolumes` output properties.
 * Updated to API version 2026-08-01.
@@ -391,7 +392,7 @@ title: Azure PowerShell release notes
 #### Az.Websites 4.2.0
 * Upgraded the Microsoft.Web API version from 2021-01-15 to 2025-05-01. Microsoft.CertificateRegistration and Microsoft.DomainRegistration remain on 2021-01-15.
 
-## Upcoming Release
+## Upcoming release: Az.Network
 #### Az.Network
 * Added provider-led ExpressRoute cross-connection migration commands, typed health results, and a port-mapping helper. Migration actions support confirmation, WhatIf, and background jobs.
     - Added `Invoke-AzExpressRouteCrossConnectionMigration` to invoke the migration action.
