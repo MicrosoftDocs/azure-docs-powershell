@@ -1,7 +1,7 @@
 ---
 title: Configuration management
 description: Learn how to manage Azure PowerShell preview configuration settings, including keys, environment variables, and file locations.
-ms.date: 12/01/2026
+ms.date: 12/02/2026
 ---
 
 # Configuration management
@@ -41,11 +41,10 @@ The configuration cmdlets are part of the Azure PowerShell preview. In a fresh P
 
 ```powershell
 Get-AzConfig -Key core.logging.level
-# Output: core.logging.level = warn [default]
 
 Get-AzConfig -Key core.logging.level | ConvertTo-Json -Depth 10
 
-# Retrieve a section (text output)
+# Retrieve a section
 Get-AzConfig -Key core
 
 # Retrieve a subsection as JSON
@@ -68,15 +67,19 @@ Set-AzConfig -Key core.logging.level -Value debug -Force
 ### List all configuration
 
 ```powershell
-# List user config only
-Get-AzConfigList
+# List all effective values, including defaults for unset keys
+Get-AzConfig
 
-# List with defaults
-Get-AzConfigList -IncludeDefaults
+# List only values configured in the file or environment
+Get-AzConfig -ConfiguredOnly
 
 # Output as JSON
-Get-AzConfigList -IncludeDefaults | ConvertTo-Json -Depth 10
+Get-AzConfig | ConvertTo-Json -Depth 10
 ```
+
+Environment variables override the configuration file, which overrides built-in defaults.
+`-ConfiguredOnly` omits default-sourced entries, including only values configured in the
+file or environment, even when those values equal their defaults.
 
 ### Delete a configuration value
 
@@ -126,14 +129,16 @@ Get-AzConfig -Key core.logging.level
 ### Workflow: Check all settings with defaults
 
 ```powershell
-Get-AzConfigList -IncludeDefaults
+Get-AzConfig
 ```
 
 ### Workflow: Reset to defaults
 
 ```powershell
-Get-AzConfigList | Where-Object { $_ -notmatch '\[default\]' } | ForEach-Object {
-  $key = ($_ -split ' = ')[0]
-  Remove-AzConfig -Key $key -Force
+# Delete file settings that aren't shadowed by environment overrides
+Get-AzConfig -ConfiguredOnly | Where-Object Source -eq 'global config' | ForEach-Object {
+  Remove-AzConfig -Key $_.Key -Force
 }
 ```
+
+Unset mapped environment variables first to also reset file settings they shadow.
