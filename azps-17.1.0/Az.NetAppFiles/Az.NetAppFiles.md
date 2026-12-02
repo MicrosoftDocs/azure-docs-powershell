@@ -6,6 +6,7 @@ Help Version: 1.0.0.0
 Locale: en-US
 content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/NetAppFiles/NetAppFiles/help/Az.NetAppFiles.md
 original_content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/NetAppFiles/NetAppFiles/help/Az.NetAppFiles.md
+ms.date: 12/01/2026
 ---
 
 # Az.NetAppFiles Module
@@ -280,6 +281,9 @@ Updates an Azure NetApp Files (ANF) account according to the optional modifiers 
 
 ### [Update-AzNetAppFilesAccountCredential](Update-AzNetAppFilesAccountCredential.md)
 Renew identity credentials
+
+### [Update-AzNetAppFilesAccountLdapBindPassword](Update-AzNetAppFilesAccountLdapBindPassword.md)
+Refreshes an Azure NetApp Files account's Lightweight Directory Access Protocol (LDAP) bind password from Azure Key Vault.
 
 ### [Update-AzNetAppFilesActiveDirectory](Update-AzNetAppFilesActiveDirectory.md)
 Updates an Azure NetApp Files (ANF) active directory configuration to the optional modifiers provided.

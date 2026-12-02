@@ -6,6 +6,7 @@ Help Version: 1.0.0.0
 Locale: en-US
 content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/Websites/Websites/help/Az.Websites.md
 original_content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/Websites/Websites/help/Az.Websites.md
+ms.date: 12/01/2026
 ---
 
 # Az.Websites Module
@@ -27,6 +28,12 @@ Gets App Service Environment. If only Resource Group is specified, it will retur
 
 ### [Get-AzAppServicePlan](Get-AzAppServicePlan.md)
 Gets an Azure App Service plan in the specified resource group.
+
+### [Get-AzAppServicePlanManagedInstance](Get-AzAppServicePlanManagedInstance.md)
+Gets worker instances in a Managed Instance App Service plan.
+
+### [Get-AzAppServicePlanRdpCredential](Get-AzAppServicePlanRdpCredential.md)
+Gets secure Remote Desktop Protocol (RDP) credentials for a Managed Instance App Service plan.
 
 ### [Get-AzDeletedWebApp](Get-AzDeletedWebApp.md)
 Gets deleted web apps in the subscription.
@@ -258,6 +265,8 @@ Resets the publishing profile for the specified Web App.
 
 ### [Reset-AzWebAppSlotPublishingProfile](Reset-AzWebAppSlotPublishingProfile.md)
 
+### [Restart-AzAppServicePlanManagedInstance](Restart-AzAppServicePlanManagedInstance.md)
+Recycles a worker in a Managed Instance App Service plan.
 
 ### [Restart-AzWebApp](Restart-AzWebApp.md)
 Restarts an Azure Web App.

@@ -6,6 +6,7 @@ Help Version: 1.0.0.0
 Locale: en-US
 content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/Workloads/Workloads/help/Az.Workloads.md
 original_content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/Workloads/Workloads/help/Az.Workloads.md
+ms.date: 12/01/2026
 ---
 
 # Az.Workloads Module
@@ -13,6 +14,10 @@ original_content_git_url: https://github.com/Azure/azure-powershell/blob/main/sr
 Microsoft Azure PowerShell: Workloads cmdlets
 
 ## Az.Workloads Cmdlets
+
+### [Get-AzWorkloadsMonitor](Get-AzWorkloadsMonitor.md)
+Gets properties of a SAP monitor for the specified subscription, resource group, and resource name.
+
 ### [Get-AzWorkloadsProviderInstance](Get-AzWorkloadsProviderInstance.md)
 Gets properties of a provider instance for the specified subscription, resource group, SAP monitor name, and resource name.
 

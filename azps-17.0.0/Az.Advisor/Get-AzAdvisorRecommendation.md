@@ -5,6 +5,7 @@ online version: https://learn.microsoft.com/powershell/module/az.advisor/Get-AzA
 schema: 2.0.0
 content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/Advisor/Advisor/help/Get-AzAdvisorRecommendation.md
 original_content_git_url: https://github.com/Azure/azure-powershell/blob/main/src/Advisor/Advisor/help/Get-AzAdvisorRecommendation.md
+ms.date: 12/01/2026
 ---
 
 # Get-AzAdvisorRecommendation
@@ -126,7 +127,7 @@ Accept wildcard characters: False
 
 ### -Filter
 The filter to apply to the recommendations.
-Filter can be applied to properties ['ResourceId', 'ResourceGroup', 'RecommendationTypeGuid', '[Category](#category)'] with operators ['eq', 'and', 'or'].
+Filter the 'ResourceId', 'ResourceGroup', 'RecommendationTypeGuid', and '[Category](#-category)' properties with the 'eq', 'and', and 'or' operators.
 Example:
 - $filter=Category eq 'Cost' and ResourceGroup eq 'MyResourceGroup'
 
