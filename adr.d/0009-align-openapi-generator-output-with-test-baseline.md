@@ -56,6 +56,36 @@ Pin expected YAML to LF using fixture-local Git attributes so Windows checkout
 conversion cannot introduce false byte differences. Keep strict output-byte
 comparison rather than normalizing generated output in the assertion.
 
+### Operation code-sample input compatibility
+
+Extend the preserved `sampleScenarios` projection to consume operation-level
+[`x-codeSamples`](https://spec.openapis.org/registry/extension/x-codeSamples.html)
+alongside `x-oaiMeta.examples`. This is an intentional extension of the captured
+Test baseline, not a change to the docs-ui schema.
+
+Each `{ lang, source, label? }` entry with inline string source becomes one
+scenario containing one request sample. Preserve array order and all entries,
+including repeated languages, labels, and snippets. Keep a nonempty label on
+both the scenario and its request sample; otherwise use the existing language
+display label for the sample. Reuse language and whitespace normalization.
+Do not infer Node.js identity from JavaScript source, group by label, or deduplicate.
+
+Emit new entries first, then append legacy normalization unchanged, retaining
+legacy request/response pairing and language distinctions. An empty or malformed
+new extension must not mask legacy examples. Diagnose malformed new entries
+and unsupported source `$ref` objects with ADR-0006's aggregated warnings;
+do not fetch or stringify references.
+
+New entries have no inferred response sample or association with payload
+examples. Media-type examples remain a separate unsupported surface.
+In the existing UI, separate scenarios are example tabs, not equivalent-language
+choices; language preference does not switch tabs. A single scenario's display
+label must live on its request sample because its scenario label is not rendered.
+The sidebar has no generic response fallback once scenarios exist, although the
+main response documentation remains. Try It takes the first parseable JSON/cURL
+request body in source order, so new-first coexistence can change its initial seed.
+No UI, payload-example, publishing, or orchestration changes belong to this extension.
+
 ## Evidence and provenance
 
 Baseline files captured from the local Test checkout on 2026-11-03:
